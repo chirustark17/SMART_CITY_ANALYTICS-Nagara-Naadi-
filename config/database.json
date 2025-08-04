@@ -1,0 +1,32 @@
+{
+  "postgresql": {
+    "host": "${POSTGRES_HOST}",
+    "port": "${POSTGRES_PORT}",
+    "database": "${POSTGRES_DB}",
+    "user": "${POSTGRES_USER}",
+    "password": "${POSTGRES_PASSWORD}",
+    "pool_size": 20,
+    "max_overflow": 30,
+    "pool_recycle": 3600,
+    "pool_pre_ping": true,
+    "echo": false
+  },
+  "mongodb": {
+    "url": "${MONGODB_URL}",
+    "database": "${MONGODB_DB}",
+    "connection_timeout": 10000,
+    "server_selection_timeout": 5000,
+    "max_pool_size": 50,
+    "retry_writes": true,
+    "retry_reads": true,
+    "write_concern": "majority"
+  },
+  "redis": {
+    "url": "${REDIS_URL}",
+    "encoding": "utf-8",
+    "decode_responses": true,
+    "retry_on_timeout": true,
+    "health_check_interval": 30,
+    "max_connections": 50
+  }
+}

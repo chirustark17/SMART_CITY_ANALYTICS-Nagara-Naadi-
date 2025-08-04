@@ -1,0 +1,62 @@
+{
+  "application": {
+    "name": "Smart City Analytics",
+    "version": "2.0.0",
+    "environment": "${ENVIRONMENT}",
+    "debug": "${DEBUG}",
+    "log_level": "${LOG_LEVEL}",
+    "timezone": "UTC"
+  },
+  "server": {
+    "host": "${API_HOST}",
+    "port": "${API_PORT}",
+    "workers": 4,
+    "reload": false,
+    "access_log": true
+  },
+  "security": {
+    "secret_key": "${SECRET_KEY}",
+    "algorithm": "HS256",
+    "access_token_expire_minutes": 1440,
+    "cors_origins": ["*"],
+    "max_request_size": "10MB",
+    "rate_limit_per_minute": 100
+  },
+  "data_processing": {
+    "batch_size": 1000,
+    "processing_interval_seconds": 300,
+    "retention_days": 90,
+    "cleanup_interval_hours": 24,
+    "max_concurrent_processes": 4
+  },
+  "ml_models": {
+    "model_path": "./models",
+    "enable_training": true,
+    "retrain_interval_hours": 168,
+    "prediction_cache_minutes": 30,
+    "confidence_threshold": 0.7
+  },
+  "monitoring": {
+    "enable_metrics": true,
+    "metrics_port": 9090,
+    "health_check_interval": 30,
+    "alert_thresholds": {
+      "error_rate": 0.05,
+      "response_time_ms": 1000,
+      "memory_usage_percent": 85,
+      "disk_usage_percent": 90
+    }
+  },
+  "websockets": {
+    "max_connections": 1000,
+    "ping_interval": 30,
+    "ping_timeout": 10,
+    "close_timeout": 10
+  },
+  "caching": {
+    "enable_redis": true,
+    "default_ttl": 300,
+    "api_response_ttl": 60,
+    "prediction_ttl": 1800
+  }
+}

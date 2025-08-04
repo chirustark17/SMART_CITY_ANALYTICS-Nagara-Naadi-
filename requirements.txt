@@ -1,0 +1,134 @@
+# FastAPI and web framework
+fastapi
+uvicorn[standard]
+python-multipart
+jinja2
+python-jose[cryptography]
+passlib[bcrypt]
+
+# Database drivers and ORMs
+sqlalchemy
+asyncpg
+psycopg2-binary
+pymongo
+redis
+motor
+
+# Data processing and analysis
+pandas
+numpy
+scipy
+
+# Machine Learning
+scikit-learn
+joblib
+xgboost
+tensorflow
+
+# Async and concurrency
+asyncio-mqtt
+celery
+
+# Configuration and environment
+pydantic
+pydantic[dotenv]
+python-dotenv
+
+# HTTP client
+httpx
+aiohttp
+requests
+
+# Time and scheduling
+APScheduler
+python-crontab
+
+# Logging and monitoring
+structlog
+prometheus-client
+
+# Security
+cryptography
+bcrypt
+
+# Testing
+pytest
+pytest-asyncio
+pytest-cov
+httpx
+faker
+
+# Code quality
+black
+isort
+flake8
+mypy
+pre-commit
+bandit
+safety
+
+# Documentation
+mkdocs
+mkdocs-material
+mkdocs-mermaid2-plugin
+
+# Utilities
+click
+tqdm
+python-slugify
+pillow
+
+# Development tools
+ipython
+jupyter
+notebook
+
+# API documentation
+swagger-ui-bundle
+
+# WebSocket support
+websockets
+
+# Date and time handling
+python-dateutil
+pytz
+
+# Email and notifications
+emails
+twilio
+
+# File processing
+openpyxl
+xlsxwriter
+
+# Geospatial data
+geopy
+shapely
+
+# Image processing
+opencv-python
+
+# Memory profiling
+memory-profiler
+psutil
+
+# JSON schema validation
+jsonschema
+
+# Rate limiting
+slowapi
+
+# Background tasks
+rq
+
+# Configuration management
+dynaconf
+
+# Performance monitoring
+py-spy
+
+# Production server
+gunicorn
+
+# Load testing
+locust

@@ -1,0 +1,762 @@
+/* Smart City Analytics - Responsive Styles */
+
+/* Base responsive breakpoints */
+/* sm: 640px and up */
+/* md: 768px and up */
+/* lg: 1024px and up */
+/* xl: 1280px and up */
+/* 2xl: 1536px and up */
+
+/* Extra Small Devices (Portrait Phones) */
+@media (max-width: 575.98px) {
+
+    /* Header adjustments */
+    .header-title {
+        font-size: 1.25rem !important;
+    }
+
+    .header-subtitle {
+        display: none;
+    }
+
+    .header-controls {
+        flex-direction: column;
+        gap: 0.5rem;
+    }
+
+    /* Sidebar adjustments */
+    .sidebar {
+        position: fixed !important;
+        top: 0;
+        left: -100%;
+        width: 100% !important;
+        height: 100vh;
+        z-index: 9999;
+        transition: left 0.3s ease-in-out;
+    }
+
+    .sidebar.open {
+        left: 0;
+    }
+
+    .sidebar-overlay {
+        position: fixed;
+        top: 0;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        background-color: rgba(0, 0, 0, 0.5);
+        z-index: 9998;
+        display: none;
+    }
+
+    .sidebar-overlay.show {
+        display: block;
+    }
+
+    /* Main content adjustments */
+    .main-content {
+        margin-left: 0 !important;
+        padding: 1rem !important;
+    }
+
+    /* Card adjustments */
+    .card {
+        margin-bottom: 1rem;
+    }
+
+    .card-body {
+        padding: 1rem !important;
+    }
+
+    /* Grid adjustments */
+    .grid-cols-2 {
+        grid-template-columns: 1fr !important;
+    }
+
+    .grid-cols-3 {
+        grid-template-columns: 1fr !important;
+    }
+
+    .grid-cols-4 {
+        grid-template-columns: repeat(2, 1fr) !important;
+    }
+
+    /* Button adjustments */
+    .btn-group {
+        flex-direction: column;
+        width: 100%;
+    }
+
+    .btn-group .btn {
+        margin-bottom: 0.5rem;
+        width: 100%;
+    }
+
+    /* Modal adjustments */
+    .modal-dialog {
+        margin: 1rem !important;
+        width: auto !important;
+    }
+
+    .modal-content {
+        height: calc(100vh - 2rem);
+        overflow-y: auto;
+    }
+
+    /* Chart container adjustments */
+    .chart-container {
+        height: 250px !important;
+        margin-bottom: 1rem;
+    }
+
+    /* Table adjustments */
+    .table-responsive {
+        font-size: 0.75rem;
+    }
+
+    .table td,
+    .table th {
+        padding: 0.5rem 0.25rem !important;
+        white-space: nowrap;
+    }
+
+    /* Hide less important table columns */
+    .table .d-none-xs {
+        display: none !important;
+    }
+
+    /* Form adjustments */
+    .form-row {
+        flex-direction: column;
+    }
+
+    .form-col {
+        width: 100% !important;
+        margin-bottom: 1rem;
+    }
+
+    /* Chat adjustments */
+    .chat-container {
+        height: 300px !important;
+    }
+
+    .chat-input-container {
+        flex-direction: column;
+        gap: 0.5rem;
+    }
+
+    /* Map adjustments */
+    .map-container {
+        height: 400px !important;
+    }
+
+    .map-controls {
+        position: absolute;
+        top: 1rem;
+        right: 1rem;
+        flex-direction: column;
+        gap: 0.5rem;
+    }
+
+    .map-legend {
+        position: absolute;
+        bottom: 1rem;
+        left: 1rem;
+        right: 1rem;
+        max-width: none;
+    }
+
+    /* Alert adjustments */
+    .alert {
+        margin-bottom: 0.5rem;
+        padding: 0.75rem !important;
+    }
+
+    /* Dropdown adjustments */
+    .dropdown-menu {
+        position: fixed;
+        top: auto !important;
+        left: 1rem !important;
+        right: 1rem !important;
+        width: auto !important;
+        max-width: none;
+    }
+
+    /* Toast adjustments */
+    .toast-container {
+        position: fixed;
+        top: 1rem;
+        left: 1rem;
+        right: 1rem;
+        max-width: none;
+    }
+
+    /* Navigation adjustments */
+    .nav-tabs {
+        flex-wrap: wrap;
+        border-bottom: none;
+    }
+
+    .nav-tab {
+        flex: 1;
+        text-align: center;
+        font-size: 0.875rem;
+        padding: 0.5rem 0.75rem;
+    }
+
+    /* Metric cards adjustments */
+    .metric-card {
+        text-align: center;
+        padding: 1rem !important;
+    }
+
+    .metric-value {
+        font-size: 1.5rem !important;
+    }
+
+    .metric-label {
+        font-size: 0.75rem !important;
+    }
+}
+
+/* Small Devices (Landscape Phones) */
+@media (min-width: 576px) and (max-width: 767.98px) {
+
+    /* Header adjustments */
+    .header-controls {
+        flex-direction: row;
+        flex-wrap: wrap;
+        gap: 0.75rem;
+    }
+
+    /* Grid adjustments */
+    .grid-cols-4 {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .grid-cols-6 {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    /* Chart adjustments */
+    .chart-container {
+        height: 300px;
+    }
+
+    /* Modal adjustments */
+    .modal-dialog {
+        max-width: 500px;
+        margin: 1.75rem auto;
+    }
+
+    /* Sidebar adjustments */
+    .sidebar {
+        width: 320px !important;
+    }
+
+    /* Main content adjustments */
+    .main-content {
+        padding: 1.5rem;
+    }
+}
+
+/* Medium Devices (Tablets) */
+@media (min-width: 768px) and (max-width: 1023.98px) {
+
+    /* Sidebar adjustments */
+    .sidebar {
+        width: 350px !important;
+    }
+
+    /* Main content adjustments */
+    .main-content {
+        margin-left: 350px;
+        padding: 2rem;
+    }
+
+    /* Grid adjustments */
+    .grid-cols-6 {
+        grid-template-columns: repeat(4, 1fr);
+    }
+
+    /* Chart adjustments */
+    .chart-container {
+        height: 350px;
+    }
+
+    /* Card adjustments */
+    .card-body {
+        padding: 1.25rem;
+    }
+
+    /* Form adjustments */
+    .form-row {
+        display: flex;
+        gap: 1rem;
+    }
+
+    .form-col {
+        flex: 1;
+    }
+
+    /* Table adjustments */
+    .table-responsive {
+        font-size: 0.875rem;
+    }
+
+    /* Button adjustments */
+    .btn-toolbar {
+        flex-wrap: wrap;
+        gap: 0.5rem;
+    }
+
+    /* Modal adjustments */
+    .modal-lg .modal-dialog {
+        max-width: 700px;
+    }
+}
+
+/* Large Devices (Desktops) */
+@media (min-width: 1024px) and (max-width: 1279.98px) {
+
+    /* Sidebar adjustments */
+    .sidebar {
+        width: 380px !important;
+    }
+
+    /* Main content adjustments */
+    .main-content {
+        margin-left: 380px;
+        padding: 2rem;
+    }
+
+    /* Grid adjustments */
+    .grid-cols-8 {
+        grid-template-columns: repeat(6, 1fr);
+    }
+
+    /* Chart adjustments */
+    .chart-container {
+        height: 400px;
+    }
+
+    /* Dashboard layout */
+    .dashboard-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 2rem;
+    }
+
+    /* Metric cards */
+    .metrics-grid {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 1.5rem;
+    }
+}
+
+/* Extra Large Devices (Large Desktops) */
+@media (min-width: 1280px) and (max-width: 1535.98px) {
+
+    /* Container adjustments */
+    .container {
+        max-width: 1200px;
+    }
+
+    /* Sidebar adjustments */
+    .sidebar {
+        width: 400px !important;
+    }
+
+    /* Main content adjustments */
+    .main-content {
+        margin-left: 400px;
+        padding: 2.5rem;
+    }
+
+    /* Dashboard layout */
+    .dashboard-grid {
+        grid-template-columns: 2fr 1fr;
+        gap: 2.5rem;
+    }
+
+    /* Chart adjustments */
+    .chart-container {
+        height: 450px;
+    }
+
+    /* Metric cards */
+    .metrics-grid {
+        grid-template-columns: repeat(4, 1fr);
+        gap: 2rem;
+    }
+}
+
+/* 2XL Devices (Ultra-wide Desktops) */
+@media (min-width: 1536px) {
+
+    /* Container adjustments */
+    .container {
+        max-width: 1400px;
+    }
+
+    /* Main content adjustments */
+    .main-content {
+        padding: 3rem;
+    }
+
+    /* Dashboard layout */
+    .dashboard-grid {
+        grid-template-columns: 2fr 1fr;
+        gap: 3rem;
+    }
+
+    /* Chart adjustments */
+    .chart-container {
+        height: 500px;
+    }
+
+    /* Metric cards */
+    .metrics-grid {
+        grid-template-columns: repeat(6, 1fr);
+        gap: 2rem;
+    }
+
+    /* Grid adjustments */
+    .grid-cols-12 {
+        grid-template-columns: repeat(12, 1fr);
+    }
+}
+
+/* Landscape orientation adjustments */
+@media (orientation: landscape) and (max-height: 500px) {
+    .sidebar {
+        height: 100vh;
+        overflow-y: auto;
+    }
+
+    .main-content {
+        height: 100vh;
+        overflow-y: auto;
+    }
+
+    .modal-content {
+        max-height: 90vh;
+        overflow-y: auto;
+    }
+
+    .chart-container {
+        height: 200px !important;
+    }
+}
+
+/* Print styles */
+@media print {
+
+    /* Hide interactive elements */
+    .sidebar,
+    .btn,
+    .dropdown,
+    .modal,
+    .toast,
+    .nav-tabs,
+    .pagination,
+    .form-control,
+    .chat-container {
+        display: none !important;
+    }
+
+    /* Adjust main content */
+    .main-content {
+        margin-left: 0 !important;
+        padding: 0 !important;
+        width: 100% !important;
+    }
+
+    /* Optimize cards for print */
+    .card {
+        break-inside: avoid;
+        margin-bottom: 1rem;
+        box-shadow: none !important;
+        border: 1px solid #ccc !important;
+    }
+
+    /* Chart adjustments */
+    .chart-container {
+        height: 300px !important;
+        break-inside: avoid;
+    }
+
+    /* Table adjustments */
+    .table {
+        font-size: 10pt;
+    }
+
+    .table th,
+    .table td {
+        padding: 4pt;
+    }
+
+    /* Typography adjustments */
+    h1 {
+        font-size: 18pt;
+    }
+
+    h2 {
+        font-size: 16pt;
+    }
+
+    h3 {
+        font-size: 14pt;
+    }
+
+    h4 {
+        font-size: 12pt;
+    }
+
+    h5 {
+        font-size: 11pt;
+    }
+
+    h6 {
+        font-size: 10pt;
+    }
+
+    p {
+        font-size: 10pt;
+    }
+
+    /* Page breaks */
+    .page-break {
+        page-break-before: always;
+    }
+
+    .no-break {
+        break-inside: avoid;
+    }
+}
+
+/* High DPI displays */
+@media (-webkit-min-device-pixel-ratio: 2),
+(min-resolution: 192dpi) {
+
+    /* Ensure crisp borders and shadows */
+    .card,
+    .modal-content,
+    .dropdown-menu {
+        box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+    }
+
+    /* Optimize icon rendering */
+    .icon {
+        image-rendering: -webkit-optimize-contrast;
+        image-rendering: crisp-edges;
+    }
+}
+
+/* Reduced motion preferences */
+@media (prefers-reduced-motion: reduce) {
+    .sidebar {
+        transition: none !important;
+    }
+
+    .modal {
+        transition: none !important;
+    }
+
+    .dropdown-menu {
+        transition: none !important;
+    }
+
+    .toast {
+        transition: none !important;
+    }
+
+    .chart-container {
+        transition: none !important;
+    }
+
+    /* Disable animations */
+    .animate-spin,
+    .animate-pulse,
+    .animate-bounce,
+    .animate-fade-in {
+        animation: none !important;
+    }
+}
+
+/* Color scheme preferences */
+@media (prefers-color-scheme: dark) {
+
+    /* Auto dark mode styles when user prefers dark */
+    :root:not([data-theme]) {
+        --gray-50: #1f2937;
+        --gray-100: #374151;
+        --gray-200: #4b5563;
+        --gray-300: #6b7280;
+        --gray-800: #f9fafb;
+        --gray-900: #ffffff;
+    }
+}
+
+/* Container queries (future-proofing) */
+@supports (container-type: inline-size) {
+    .chart-container {
+        container-type: inline-size;
+    }
+
+    @container (max-width: 400px) {
+        .chart-legend {
+            flex-direction: column;
+            text-align: center;
+        }
+    }
+
+    @container (min-width: 600px) {
+        .chart-controls {
+            flex-direction: row;
+            justify-content: space-between;
+        }
+    }
+}
+
+/* Utility classes for responsive visibility */
+.show-xs {
+    display: block;
+}
+
+.show-sm {
+    display: none;
+}
+
+.show-md {
+    display: none;
+}
+
+.show-lg {
+    display: none;
+}
+
+.show-xl {
+    display: none;
+}
+
+@media (min-width: 640px) {
+    .show-xs {
+        display: none;
+    }
+
+    .show-sm {
+        display: block;
+    }
+
+    .hide-sm {
+        display: none;
+    }
+}
+
+@media (min-width: 768px) {
+    .show-sm {
+        display: none;
+    }
+
+    .show-md {
+        display: block;
+    }
+
+    .hide-md {
+        display: none;
+    }
+}
+
+@media (min-width: 1024px) {
+    .show-md {
+        display: none;
+    }
+
+    .show-lg {
+        display: block;
+    }
+
+    .hide-lg {
+        display: none;
+    }
+}
+
+@media (min-width: 1280px) {
+    .show-lg {
+        display: none;
+    }
+
+    .show-xl {
+        display: block;
+    }
+
+    .hide-xl {
+        display: none;
+    }
+}
+
+/* Responsive text sizes */
+.text-responsive {
+    font-size: 0.875rem;
+}
+
+@media (min-width: 640px) {
+    .text-responsive {
+        font-size: 1rem;
+    }
+}
+
+@media (min-width: 768px) {
+    .text-responsive {
+        font-size: 1.125rem;
+    }
+}
+
+@media (min-width: 1024px) {
+    .text-responsive {
+        font-size: 1.25rem;
+    }
+}
+
+/* Responsive spacing */
+.space-responsive {
+    gap: 0.5rem;
+}
+
+@media (min-width: 640px) {
+    .space-responsive {
+        gap: 1rem;
+    }
+}
+
+@media (min-width: 768px) {
+    .space-responsive {
+        gap: 1.5rem;
+    }
+}
+
+@media (min-width: 1024px) {
+    .space-responsive {
+        gap: 2rem;
+    }
+}
+
+/* Focus management for better accessibility */
+@media (max-width: 767.98px) {
+
+    /* Larger tap targets on mobile */
+    .btn,
+    .form-control,
+    .dropdown-item {
+        min-height: 44px;
+        display: flex;
+        align-items: center;
+    }
+
+    /* Ensure focus is visible */
+    :focus {
+        outline: 2px solid var(--primary-blue) !important;
+        outline-offset: 2px !important;
+    }
+}
